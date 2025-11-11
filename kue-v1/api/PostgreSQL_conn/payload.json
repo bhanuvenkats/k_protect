@@ -1,0 +1,42 @@
+{
+  "data_source_code": "NRJCU8T9",
+  "schemas": [
+    {
+      "schema_name": "kue",
+      "description": "",
+      "is_new": false,
+      "is_deleted": false,
+      "tables": [
+        {
+          "table_name": "example_table2",
+          "description": "",
+          "is_new": false,
+          "is_deleted": true, 
+          "columns": [
+            {
+              "column_name": "id",
+              "data_type": "serial4",
+              "description": "",
+              "is_new": false,
+              "is_deleted": true
+            },
+            {
+              "column_name": "is_active",
+              "data_type": "boolean",
+              "description": "",
+              "is_new": false,
+              "is_deleted": true
+            },
+            {
+              "column_name": "app_code",
+              "data_type": "varchar(8)",
+              "description": "",
+              "is_new": false,
+              "is_deleted": true
+            }
+          ]
+          }
+      ]
+    }
+  ]
+}

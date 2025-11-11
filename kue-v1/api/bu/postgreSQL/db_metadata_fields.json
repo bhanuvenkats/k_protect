@@ -1,0 +1,90 @@
+{
+  "Connec_name": {
+    "name": "Connection Name",
+    "type": "text",
+    "label": "Enter a name for this database connection.",
+    "order": 10,
+    "hidden": false,
+    "default": "",
+    "is_editable": true,
+    "is_required": true
+  },
+  "description": {
+    "name": "Connection Description",
+    "type": "textarea",
+    "label": "Enter a description for this database connection.",
+    "order": 20,
+    "hidden": false,
+    "default": "",
+    "is_editable": true,
+    "is_required": true
+  },
+  "ssl": {
+    "name": "Database SSL Mode",
+    "type": "select",
+    "label": "Select the SSL mode for the database connection.",
+    "order": 30,
+    "hidden": false,
+    "default": "disable",
+    "options": [
+      "disable",
+      "allow",
+      "prefer",
+      "require",
+      "verify-ca",
+      "verify-full"
+    ],
+    "is_editable": true,
+    "is_required": true
+  },
+  "host": {
+    "name": "Database Host",
+    "type": "text",
+    "label": "Enter the hostname or IP address for the database server.",
+    "order": 40,
+    "hidden": false,
+    "default": "localhost",
+    "is_editable": true,
+    "is_required": true
+  },
+  "name": {
+    "name": "Database Name",
+    "type": "text",
+    "label": "Enter the name of the database to connect to.",
+    "order": 50,
+    "hidden": false,
+    "default": "kue",
+    "is_editable": true,
+    "is_required": true
+  },
+  "port": {
+    "name": "Database Port",
+    "type": "number",
+    "label": "Enter the port number for the database connection.",
+    "order": 60,
+    "hidden": false,
+    "default": 5432,
+    "is_editable": true,
+    "is_required": true
+  },
+  "user": {
+    "name": "Database User",
+    "type": "text",
+    "label": "Enter the username for the database connection.",
+    "order": 70,
+    "hidden": false,
+    "default": "postgres",
+    "is_editable": true,
+    "is_required": true
+  },
+  "password": {
+    "name": "Database Password",
+    "type": "password",
+    "label": "Enter the password for the database user.",
+    "order": 80,
+    "hidden": true,
+    "default": "secure_password",
+    "is_editable": true,
+    "is_required": true
+  }
+}

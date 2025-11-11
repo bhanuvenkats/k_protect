@@ -1,0 +1,63 @@
+{
+  "connec_name": {
+    "name": "Connection Name",
+    "type": "text",
+    "label": "Enter a name for this database connection.",
+    "order": 10,
+    "hidden": false,
+    "default": "",
+    "is_editable": true,
+    "is_required": true
+  },
+  "description": {
+    "name": "Connection Description",
+    "type": "textarea",
+    "label": "Enter a description for this database connection.",
+    "order": 20,
+    "hidden": false,
+    "default": "",
+    "is_editable": true,
+    "is_required": true
+  },
+  "encoding": {
+    "name": "File Encoding",
+    "type": "select",
+    "label": "Select the encoding used in the CSV file.",
+    "order": 30,
+    "hidden": false,
+    "default": "utf-8",
+    "options": ["utf-8", "utf-16", "latin1", "ascii"],
+    "is_editable": true,
+    "is_required": true
+  },
+  "delimiter": {
+    "name": "Delimiter",
+    "type": "text",
+    "label": "Enter the delimiter character used in the CSV file (e.g., , or ;).",
+    "order": 40,
+    "hidden": false,
+    "default": ",",
+    "is_editable": true,
+    "is_required": true
+  },
+  "file_path": {
+    "name": "CSV File Path",
+    "type": "text",
+    "label": "Enter the file path to the CSV file.",
+    "order": 50,
+    "hidden": false,
+    "default": "/data/files/data.csv",
+    "is_editable": true,
+    "is_required": true
+  },
+  "has_header": {
+    "name": "Has Header Row",
+    "type": "boolean",
+    "label": "Does the CSV file have a header row?",
+    "order": 60,
+    "hidden": false,
+    "default": true,
+    "is_editable": true,
+    "is_required": true
+  }
+}

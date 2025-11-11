@@ -1,0 +1,39 @@
+Settlement Manipulation: Insiders or compromised systems could alter settlement schedules, payout amounts, or bank account details, diverting funds to unauthorized recipients.
+
+Insider Threats: Employees or contractors with privileged access may manipulate transaction records, override risk controls, or leak sensitive data for personal gain.
+
+
+Regulatory Evasion: Merchants may misclassify their business type, underreport sales, or use multiple accounts to evade transaction limits, tax obligations, or regulatory scrutiny.
+
+Refund and Chargeback Abuse: Merchants or colluding customers may exploit refund and chargeback processes to siphon funds, create fake disputes, or repeatedly request refunds for delivered goods/services.
+
+Synthetic Identity and Account Takeover: Attackers may use synthetic identities or compromise merchant/customer accounts to initiate unauthorized transactions, change payout details, or divert funds.
+
+
+- __Transaction Laundering:__ Illicit businesses may use legitimate merchant accounts to process payments for illegal goods or services, hiding the true nature of transactions. This can occur if merchant monitoring and transaction pattern analysis are insufficient.
+
+-
+Merchant Onboarding Fraud: Fraudsters may submit fake or stolen business credentials, bank details, or compliance documents to onboard as merchants. If KYC/AML checks are weak or automated systems are bypassed, shell companies or mule accounts can be created to launder money or process fraudulent transactions.
+
+Merchant Collusion: Multiple merchants may collude to create circular transactions, inflate sales volumes, or launder money through coordinated payment flows, making detection difficult if transaction monitoring is not sophisticated.
+
+
+Refund Looping via Multiple Payment Methods: A customer makes a purchase using one payment method, then claims non-receipt and requests a refund to a different method (e.g., original payment via card, refund to wallet or UPI), exploiting weak refund validation to double-dip or launder funds.
+
+
+__Synthetic Identity Farming:__ Customers create multiple synthetic identities using slight variations in KYC data to exploit sign-up bonuses, referral programs, or to spread fraudulent activity across many accounts, making detection difficult.
+
+__Cross-Platform Chargeback Exploitation:__ A customer makes a purchase through the aggregator, then initiates a chargeback with their card issuer while simultaneously requesting a refund from the merchant, exploiting slow reconciliation to receive double compensation.
+
+
+__Device/Location Spoofing:__ Customers use VPNs, emulators, or device spoofing tools to appear as if they are transacting from different geographies, bypassing geo-restrictions, or triggering region-specific offers and bonuses.
+
+
+__Delayed Settlement Draining:__ A merchant processes a large volume of fraudulent transactions, then quickly changes their settlement bank account details before the fraud is detected, draining funds during the settlement window.
+
+
+__Category Misrepresentation:__ Merchants misclassify their business as a low-risk category (e.g., groceries) to benefit from lower fees or less scrutiny, while actually processing high-risk or restricted transactions (e.g., gambling, adult content)
+
+
+1. __Merchant Collusion for Loyalty Abuse:__ Multiple merchants collude to create fake sales and returns, cycling funds and exploiting aggregator loyalty or cashback programs for profit.
+2. __Onboarding Churn:__ A merchant repeatedly onboards under new identities, exploits sign-up incentives, processes fraudulent transactions, and then abandons the account before detection, repeating the cycle.
